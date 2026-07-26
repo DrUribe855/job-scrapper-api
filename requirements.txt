@@ -1,0 +1,29 @@
+# Job Scraper Dependencies
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# MySQL database
+pymysql>=1.1.0
+cryptography>=41.0.0
+
+# HTTP retry logic
+urllib3>=2.0.0
+
+# Discord bot
+discord.py>=2.7.0
+python-dotenv>=1.0.0
+
+# Optional: Playwright for JavaScript-rendered pages
+# playwright>=1.40.0
+# playwright install chromium
+
+# Optional: Scrapy for more advanced scraping
+# scrapy>=2.11.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+responses>=0.24.0
